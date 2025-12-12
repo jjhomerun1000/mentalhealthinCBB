@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Mental Health in College Baseball — Jackson Sirois</title>
+  <meta name="description" content="An article about mental health challenges facing college baseball players and a path forward." />
+  <style>
+    :root{--bg:#0f1724;--card:#0b1220;--accent:#7dd3fc;--muted:#94a3b8;--glass:rgba(255,255,255,0.03)}
+    *{box-sizing:border-box}
+    html,body{height:100%;margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial; background:linear-gradient(180deg,#071025 0%, #081427 60%);color:#e6eef6}
+    .container{max-width:960px;margin:40px auto;padding:28px}
+    header.site{display:flex;align-items:center;gap:18px;margin-bottom:18px}
+    .logo{width:64px;height:64px;border-radius:12px;background:linear-gradient(135deg,var(--accent),#60a5fa);display:flex;align-items:center;justify-content:center;color:#07203a;font-weight:700;font-size:20px;box-shadow:0 6px 18px rgba(0,0,0,.6)}
+    .meta{line-height:1}
+    .meta h1{margin:0;font-size:26px}
+    .meta p{margin:2px 0;color:var(--muted)}
+
+    .card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));border-radius:12px;padding:26px;box-shadow:0 8px 30px rgba(2,6,23,.6);border:1px solid rgba(255,255,255,0.03)}
+
+    .hero{display:grid;grid-template-columns:1fr;gap:18px;margin-bottom:18px}
+    .lede{color:#dbeafe;font-size:18px}
+    article{line-height:1.66;color:#e6eef6}
+    article h2{margin-top:18px}
+    .aside{margin-top:18px;padding:14px;background:var(--glass);border-radius:10px;color:var(--muted)}
+
+    footer{display:flex;justify-content:space-between;align-items:center;margin-top:20px;color:var(--muted);font-size:14px}
+    .cta{background:linear-gradient(90deg,var(--accent),#60a5fa);padding:10px 14px;border-radius:10px;color:#022431;font-weight:700;border:none;cursor:pointer}
+
+    /* reading progress */
+    #progressWrap{position:fixed;left:0;right:0;top:0;height:6px;background:transparent;z-index:999}
+    #progress{height:6px;background:linear-gradient(90deg,var(--accent),#60a5fa);width:0%;border-bottom:1px solid rgba(255,255,255,.08)}
+
+    /* responsive */
+    @media(min-width:840px){
+      .hero{grid-template-columns:2fr 360px}
+      .meta h1{font-size:32px}
+    }
+
+    /* small helper styles */
+    .small{font-size:14px;color:var(--muted)}
+    .share{display:flex;gap:8px}
+    .pill{background:rgba(255,255,255,0.03);padding:8px 10px;border-radius:999px}
+  </style>
+</head>
+<body>
+  <div id="progressWrap"><div id="progress"></div></div>
+  <div class="container">
+    <header class="site">
+      <div class="logo">JS</div>
+      <div class="meta">
+        <h1>Mental Health in College Baseball</h1>
+        <p class="small">Posted by: <strong>Jackson Sirois</strong> • Blog • Mental health • College sports</p>
+      </div>
+    </header>
+
+    <main class="card hero">
+      <section>
+        <p class="lede">Recently, more and more awareness and talks about mental health in college sports have finally become much more popular. In schools all across the nation there has been multiple studies that have highlighted a big issue that has not been covered as heavily as it should have been—It is obvious now how student-athletes deal with a lot higher levels of anxiety, depression, and stress than their non-athlete peers at their schools.</p>
+
+        <article aria-label="Blog post content">
+          <h2>What the data shows</h2>
+          <p>One 2023 National Library of Medicine report displayed information that 17% of college athletes experienced depressive episodes, and 22% reported anxiety disorders.</p>
+
+          <h2>Why college baseball is different</h2>
+          <p>Baseball may look calm and like the players are under control and composed from the bleachers...</p>
+
+          <h2>The mental toll by the numbers</h2>
+          <p>Studies have shown that 20–30% of student-athletes experience significant symptoms of anxiety or depression.</p>
+
+          <h2>The path forward</h2>
+          <p>Fixing the current mental health crisis in college baseball will not happen overnight...</p>
+        </article>
+
+        <footer>
+          <div class="small">© <span id="year"></span> Jackson Sirois</div>
+        </footer>
+      </section>
+
+      <aside class="aside">
+        <h3 style="margin-top:0">Quick facts</h3>
+        <ul>
+          <li>17% of college athletes reported depressive episodes</li>
+          <li>22% reported anxiety disorders</li>
+        </ul>
+      </aside>
+    </main>
+  </div>
+</body>
+</html>
